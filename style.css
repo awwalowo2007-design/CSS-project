@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.body{
+    background:#081b29
+    
+}
+
+ 
+.header{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a{
+    font-size: 20px;
+    font-family: 'roboto',;
+    margin-left: 35px;
+    color: whitesmoke;
+    font-weight: 500;
+    transition: .3s;
+    text-decoration: #081b29;
+}
+
+.navbar a:hover,
+.navbar a.active{
+    color: tomato;
+}
+
+.home  {
+    /* display: flex; */
+    align-items: center;
+    align-content: center;
+    color:white;
+    padding: 0 2.5rem;
+    height: 90vh;
+}
+
+.home::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    animation: slide 20s linear infinite;
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGFyaXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60') no-repeat center center/cover;
+    z-index: -1;
+    opacity: .5;
+}
+
+.home-content{
+    max-width: 600px;
+}
+
+.home-content h1{
+    font-size: 50px;
+    font-family: 'roboto',;
+    font-weight: 700;
+}
+
+.home-content h3{
+    font-size: 30px;
+    font-family: 'roboto',;
+    font-weight: 500;
+    color: tomato;
+}
+
+.home-content p{
+    font-size: 20px;
+}
+
+.icons {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    width: 160px ;
+    bottom: 180px;
+
+}
+
+.icons a{
+    /* position: relative; */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    width: 40px;
+    height: 40px;
+    border: 3px solid tomato;
+    border-radius: 50%;
+    font-size: 30px;
+    color: tomato;
+}
+
+.icons a:hover{
+    background: tomato;
+    color: white;
+    transition: .3s;
+}
